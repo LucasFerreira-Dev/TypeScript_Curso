@@ -1,0 +1,6 @@
+{
+    "window.zoomLevel": 3.8,
+    "window.commandCenter": false,
+    "terminal.integrated.defaultLocation": "editor",
+    "terminal.integrated.defaultProfile.windows": "Command Prompt"
+}
